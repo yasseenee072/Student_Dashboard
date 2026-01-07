@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goals & Habits - Student Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<video autoplay muted loop playsinline class="bg-video">
+    <source src="rainy-lofi.mp4" type="video/mp4">
+</video>
+
+<header>
+    <div class="container">
+        <h1>🎓 Student Survival & Learning Dashboard</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="timetable.html">Timetable</a></li>
+                <li><a href="goals.html" class="active">Goals </a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+
+    <section>
+        <h2>🎯 Goals</h2>
+        <p>Set meaningful weekly goals, build productive study habits, and track your accomplishments. Stay motivated and accountable by monitoring your progress.</p>
+    </section>
+
+    <section>
+        <h2>This Week's Goals</h2>
+        <p>Your focused objectives for the week ahead:</p>
+        
+        <ol class="goal-list">
+            <li>Complete all Mathematics assignments and practice problems for Calculus I</li>
+            <li>Finish the Physics lab report on Mechanics experiments</li>
+            <li>Read and summarize 2 chapters from English Literature textbook</li>
+            <li>Contribute to group project for Data Structures course</li>
+            <li>Study organic chemistry reactions and mechanisms - minimum 3 hours</li>
+            <li>Review notes from all lectures and consolidate into study guides</li>
+            <li>Maintain consistent study schedule: 15 hours minimum this week</li>
+        </ol>
+
+        <div class="cards">
+            <article class="card">
+                <h3>🎯 Total Goals</h3>
+                <p class="stat-value">7</p>
+                <p>This week</p>
+            </article>
+            <article class="card success">
+                <h3>✅ Completed</h3>
+                <p class="stat-value">3</p>
+                <p>43% done</p>
+            </article>
+            <article class="card highlight">
+                <h3>⏳ In Progress</h3>
+                <p class="stat-value">3</p>
+                <p>43% ongoing</p>
+            </article>
+            <article class="card">
+                <h3>📋 Pending</h3>
+                <p class="stat-value">1</p>
+                <p>14% upcoming</p>
+            </article>
+        </div>
+    </section>
+
+
+
+    <section>
+        <h2>🏆 Long-term Academic Goals</h2>
+        <ul>
+            <li>Maintain GPA above 3.7 throughout the semester</li>
+            <li>Complete all assignments on time with high quality</li>
+            <li>Master data structures and algorithms for career readiness</li>
+            <li>Develop strong writing and communication skills</li>
+            <li>Participate actively in all class discussions and group projects</li>
+            <li>Explore internship opportunities by mid-semester</li>
+            <li>Build a strong portfolio with key course projects</li>
+            <li>Graduate with honors and distinction in major</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>➕ Add a New Goal</h2>
+        <form>
+            <fieldset>
+                <legend>Create a New Goal</legend>
+
+                <label for="goal-name">Goal Title *</label>
+                <input 
+                    type="text" 
+                    id="goal-name" 
+                    name="goal-name" 
+                    placeholder="e.g., Complete Physics Lab Report" 
+                    required
+                >
+
+                <label for="goal-category">Category</label>
+                <select id="goal-category" name="goal-category">
+                    <option value="academic">Academic</option>
+                    <option value="skills">Skills Development</option>
+                    <option value="wellness">Wellness & Health</option>
+                    <option value="habits">Habit Building</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="goal-priority">Priority Level</label>
+                <select id="goal-priority" name="goal-priority">
+                    <option value="low">Low</option>
+                    <option value="medium" selected>Medium</option>
+                    <option value="high">High</option>
+                </select>
+
+                <label for="goal-deadline">Target Deadline</label>
+                <input 
+                    type="date" 
+                    id="goal-deadline" 
+                    name="goal-deadline"
+                >
+
+                <label for="goal-description">Description</label>
+                <textarea 
+                    id="goal-description" 
+                    name="goal-description" 
+                    placeholder="Provide more details about your goal, steps needed, and expected outcomes"
+                ></textarea>
+
+                <div class="form-actions">
+                    <button type="submit" class="success">Add Goal</button>
+                    <button type="reset" class="secondary">Clear</button>
+                </div>
+            </fieldset>
+        </form>
+    </section>
+
+    <section>
+        <h2>💡 3 Effective Goal-Setting Methods</h2>
+        
+        <div class="cards">
+            <article class="card">
+                <h3 class="method-title">1️⃣ SMART Goals</h3>
+                <p><strong>Make your goals Specific, Measurable, Achievable, Relevant, and Time-bound</strong></p>
+                <ul class="indent-list">
+                    <li><strong>Specific:</strong> "Complete 50 calculus problems" (not just "Study math")</li>
+                    <li><strong>Measurable:</strong> "Score 85% on Physics test" (track your progress)</li>
+                    <li><strong>Achievable:</strong> Set realistic targets based on your capacity</li>
+                    <li><strong>Relevant:</strong> Focus on goals that matter to your studies</li>
+                    <li><strong>Time-bound:</strong> "Finish by Friday" (add deadlines)</li>
+                </ul>
+                <p class="example"><strong>Example:</strong> "I will complete all 5 chemistry lab reports and score 80%+ by the end of the semester."</p>
+            </article>
+        
+
+        
+            <article class="card">
+                <h3 class="method-title">2️⃣ OKRs (Objectives & Key Results)</h3>
+                <p><strong>Set big objectives with 3-5 measurable key results to track success</strong></p>
+                <ul class="indent-list">
+                    <li><strong>Objective:</strong> Your big goal (e.g., "Master Data Structures")</li>
+                    <li><strong>Key Results:</strong> 3-5 specific outcomes that define success</li>
+                    <li>Easy to track and adjust during the semester</li>
+                    <li>Great for both short-term and long-term goals</li>
+                </ul>
+                <p class="example"><strong>Example:</strong></p>
+                <p class="method-body-indent"><strong>Objective:</strong> Master Data Structures<br>
+                <strong>Key Results:</strong></p>
+                <ul class="method-sub-indent">
+                    <li>Complete 40 practice problems (Target: 90% correct)</li>
+                    <li>Build 2 data structure projects (Target: Grade A)</li>
+                    <li>Score 85%+ on the final exam</li>
+                </ul>
+            </article>
+        
+
+        
+            <article class="card"> 
+                <h3 class="method-title">3️⃣ 80/20 Rule (Pareto Principle)</h3>
+                <p><strong>Focus on the 20% of activities that produce 80% of your results</strong></p>
+                <ul class="indent-list">
+                    <li>Identify the most impactful study activities</li>
+                    <li>Prioritize high-value tasks over busy work</li>
+                    <li>Spend less time on low-impact activities</li>
+                    <li>Regular review: monthly, adjust your priorities based on results</li>
+                </ul>
+                <p class="example"><strong>Example:</strong></p>
+                <p class="method-body-indent">80% of your grade comes from: Practice problems (40%) + Exams (40%)<br>
+                20% comes from: Attendance (10%) + Assignments (10%)<br>
+                <strong>→ Focus MORE on problems & exam prep, organize assignments efficiently</strong></p>
+                </article>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Student Survival & Learning Dashboard | Designed for Academic Success</p>
+</footer>
